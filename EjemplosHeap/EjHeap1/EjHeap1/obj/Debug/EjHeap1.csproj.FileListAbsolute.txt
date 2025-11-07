@@ -1,0 +1,7 @@
+C:\EjemplosModulo4\EjemplosHeap\EjHeap1\EjHeap1\bin\Debug\EjHeap1.exe.config
+C:\EjemplosModulo4\EjemplosHeap\EjHeap1\EjHeap1\bin\Debug\EjHeap1.exe
+C:\EjemplosModulo4\EjemplosHeap\EjHeap1\EjHeap1\bin\Debug\EjHeap1.pdb
+C:\EjemplosModulo4\EjemplosHeap\EjHeap1\EjHeap1\obj\Debug\EjHeap1.csproj.AssemblyReference.cache
+C:\EjemplosModulo4\EjemplosHeap\EjHeap1\EjHeap1\obj\Debug\EjHeap1.csproj.CoreCompileInputs.cache
+C:\EjemplosModulo4\EjemplosHeap\EjHeap1\EjHeap1\obj\Debug\EjHeap1.exe
+C:\EjemplosModulo4\EjemplosHeap\EjHeap1\EjHeap1\obj\Debug\EjHeap1.pdb

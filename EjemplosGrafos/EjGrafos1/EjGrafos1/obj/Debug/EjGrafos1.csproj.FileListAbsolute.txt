@@ -1,0 +1,7 @@
+C:\EjemplosModulo4\EjemplosGrafos\EjGrafos1\EjGrafos1\bin\Debug\EjGrafos1.exe.config
+C:\EjemplosModulo4\EjemplosGrafos\EjGrafos1\EjGrafos1\bin\Debug\EjGrafos1.exe
+C:\EjemplosModulo4\EjemplosGrafos\EjGrafos1\EjGrafos1\bin\Debug\EjGrafos1.pdb
+C:\EjemplosModulo4\EjemplosGrafos\EjGrafos1\EjGrafos1\obj\Debug\EjGrafos1.csproj.AssemblyReference.cache
+C:\EjemplosModulo4\EjemplosGrafos\EjGrafos1\EjGrafos1\obj\Debug\EjGrafos1.csproj.CoreCompileInputs.cache
+C:\EjemplosModulo4\EjemplosGrafos\EjGrafos1\EjGrafos1\obj\Debug\EjGrafos1.exe
+C:\EjemplosModulo4\EjemplosGrafos\EjGrafos1\EjGrafos1\obj\Debug\EjGrafos1.pdb

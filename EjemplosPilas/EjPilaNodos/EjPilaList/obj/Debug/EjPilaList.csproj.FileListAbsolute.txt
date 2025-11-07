@@ -1,0 +1,7 @@
+C:\EjemplosModulo4\EjemplosPilas\EjPilaNodos\EjPilaList\bin\Debug\EjPilaList.exe.config
+C:\EjemplosModulo4\EjemplosPilas\EjPilaNodos\EjPilaList\bin\Debug\EjPilaList.exe
+C:\EjemplosModulo4\EjemplosPilas\EjPilaNodos\EjPilaList\bin\Debug\EjPilaList.pdb
+C:\EjemplosModulo4\EjemplosPilas\EjPilaNodos\EjPilaList\obj\Debug\EjPilaList.csproj.AssemblyReference.cache
+C:\EjemplosModulo4\EjemplosPilas\EjPilaNodos\EjPilaList\obj\Debug\EjPilaList.csproj.CoreCompileInputs.cache
+C:\EjemplosModulo4\EjemplosPilas\EjPilaNodos\EjPilaList\obj\Debug\EjPilaList.exe
+C:\EjemplosModulo4\EjemplosPilas\EjPilaNodos\EjPilaList\obj\Debug\EjPilaList.pdb

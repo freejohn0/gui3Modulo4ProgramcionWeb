@@ -1,0 +1,11 @@
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\bin\Debug\ArbolBinario.exe.config
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\bin\Debug\ArbolBinario.exe
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\bin\Debug\ArbolBinario.pdb
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.csproj.AssemblyReference.cache
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.Properties.Resources.resources
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.csproj.GenerateResource.cache
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.csproj.CoreCompileInputs.cache
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.exe
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.pdb
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.exe.config
+C:\EjemplosModulo4\EjemplosArboles\ArbolBinario\ArbolBinario\obj\Debug\ArbolBinario.Form1.resources

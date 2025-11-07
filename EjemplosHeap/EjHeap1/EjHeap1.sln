@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EjHeap1", "EjHeap1\EjHeap1.csproj", "{7C628E40-B139-4894-906C-837BCCAC948B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C628E40-B139-4894-906C-837BCCAC948B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C628E40-B139-4894-906C-837BCCAC948B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C628E40-B139-4894-906C-837BCCAC948B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C628E40-B139-4894-906C-837BCCAC948B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B3E15734-54AD-471A-A04D-858E9690CF01}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EjGrafos1", "EjGrafos1\EjGrafos1.csproj", "{8B8F6266-7162-490D-8A66-E0AC8F4FA3CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EjGrafos2", "EjGrafos2\EjGrafos2.csproj", "{FBB5341D-CCD8-4C94-8080-B9BB8F303922}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B8F6266-7162-490D-8A66-E0AC8F4FA3CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B8F6266-7162-490D-8A66-E0AC8F4FA3CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B8F6266-7162-490D-8A66-E0AC8F4FA3CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B8F6266-7162-490D-8A66-E0AC8F4FA3CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBB5341D-CCD8-4C94-8080-B9BB8F303922}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBB5341D-CCD8-4C94-8080-B9BB8F303922}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBB5341D-CCD8-4C94-8080-B9BB8F303922}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBB5341D-CCD8-4C94-8080-B9BB8F303922}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BBD88581-CCB4-4DD5-893F-B45B3E1454EB}
+	EndGlobalSection
+EndGlobal
